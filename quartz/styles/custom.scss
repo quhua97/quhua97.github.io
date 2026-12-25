@@ -40,3 +40,17 @@
 .canvas-node-text:has(a[href]) {
   cursor: pointer;
 }
+
+.canvas-node {
+  border: none;
+  box-shadow: none;
+}
+.canvas-node:hover {
+  box-shadow: none;
+}
+.canvas-node-text:hover {
+  background: var(--lightgray);
+}
+.transclude-src {
+  display: none;
+}
