@@ -1,7 +1,7 @@
 {
 	"nodes":[
-		{"id":"51faecaa8927a410","type":"text","text":"[[真菌界Fungi|真菌界]]","x":-540,"y":345,"width":100,"height":50,"color":"1"},
-		{"id":"d4b5c3ed0d60e398","type":"text","text":"双核亚界","x":-346,"y":345,"width":126,"height":50},
+		{"id":"51faecaa8927a410","type":"text","text":"[[真菌界Fungi|真菌界]]\nFungi","x":-540,"y":345,"width":100,"height":50,"color":"1"},
+		{"id":"d4b5c3ed0d60e398","type":"text","text":"双核亚界\nDikarya","x":-346,"y":345,"width":126,"height":50},
 		{"id":"750623d205b268e9","type":"text","text":"子囊菌门","x":-160,"y":295,"width":126,"height":50},
 		{"id":"87a99bfd5d5ef3dc","type":"text","text":"担子菌门","x":-160,"y":395,"width":126,"height":50}
 	],
