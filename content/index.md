@@ -18,7 +18,7 @@ tags:
 
 ## 栏目 / Sections
 
-- [[classification/分类系统总览|分类系统 / Classification]] — 分类框架、阶元与系统树
+- [[树状视图|分类系统 / Classification]] — 分类框架、阶元与系统树
 - [[updates/研究进展索引|研究进展 / Research Updates]] — 新文献、新分类单元与系统发育修订
 - [[literature/文献笔记索引|文献与笔记 / Literature]] — 文献要点与方法笔记
 

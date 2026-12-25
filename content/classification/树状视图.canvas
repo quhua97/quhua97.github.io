@@ -1,0 +1,13 @@
+{
+	"nodes":[
+		{"id":"1e51f116498b9476","type":"file","file":"classification/界门/双核亚界.md","x":-100,"y":220,"width":166,"height":50},
+		{"id":"e213b4d39ce12f5a","type":"file","file":"classification/界门/担子菌门.md","x":140,"y":320,"width":159,"height":50},
+		{"id":"835ce253d06244d6","type":"file","file":"classification/界门/子囊菌门.md","x":140,"y":120,"width":159,"height":50},
+		{"id":"b34dd9ba019ab678","type":"file","file":"classification/界门/真菌界Fungi.md","x":-360,"y":205,"width":140,"height":80}
+	],
+	"edges":[
+		{"id":"c3ec9a1761ee188a","fromNode":"b34dd9ba019ab678","fromSide":"right","toNode":"1e51f116498b9476","toSide":"left"},
+		{"id":"891dbd362b5c29b0","fromNode":"1e51f116498b9476","fromSide":"right","toNode":"835ce253d06244d6","toSide":"left"},
+		{"id":"7a1870304cf551b7","fromNode":"1e51f116498b9476","fromSide":"right","toNode":"e213b4d39ce12f5a","toSide":"left"}
+	]
+}

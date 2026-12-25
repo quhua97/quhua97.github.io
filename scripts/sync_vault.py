@@ -88,6 +88,19 @@ def main() -> None:
             dst.write_text(rewrite_links(text), encoding="utf-8", newline="\n")
             copied.append(f"{dst_folder}/{rel}")
 
+        # Canvas files have no frontmatter; Quartz publishes them when referenced
+        # by a published note (explicit-publish plugin).
+        for canvas in sorted(src_dir.rglob("*.canvas")):
+            rel = canvas.relative_to(src_dir).as_posix()
+            text = canvas.read_text(encoding="utf-8")
+            text = rewrite_links(text)
+            for old, new in LINK_MAP.items():
+                text = text.replace(f'"{old}', f'"{new}')
+            dst = CONTENT / dst_folder / rel
+            dst.parent.mkdir(parents=True, exist_ok=True)
+            dst.write_text(text, encoding="utf-8", newline="\n")
+            copied.append(f"{dst_folder}/{rel}")
+
     print(f"Copied {len(copied)} note(s):")
     for c in copied:
         print("  +", c)
