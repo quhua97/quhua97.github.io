@@ -73,6 +73,19 @@ def main() -> None:
         else:
             skipped.append("00-Home/主页.md (publish != true)")
 
+    # Canvas files kept in 00-Home are embedded by both index.md and
+    # classification/树状视图.md; Quartz resolves embeds relative to each page,
+    # so publish a copy at the site root and in classification/.
+    for canvas in sorted((VAULT / "00-Home").glob("*.canvas")):
+        text = rewrite_links(canvas.read_text(encoding="utf-8"))
+        for old, new in LINK_MAP.items():
+            text = text.replace(f'"{old}', f'"{new}')
+        for dst in (CONTENT / canvas.name, CONTENT / "classification" / canvas.name):
+            dst.parent.mkdir(parents=True, exist_ok=True)
+            dst.write_text(text, encoding="utf-8", newline="\n")
+        copied.append(canvas.name)
+        copied.append(f"classification/{canvas.name}")
+
     for src_folder, dst_folder in FOLDER_MAP.items():
         src_dir = VAULT / src_folder
         if not src_dir.is_dir():
